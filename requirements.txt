@@ -1,0 +1,17 @@
+# Core analysis
+pandas>=3.1.1
+numpy>=2.5.4
+
+# Visualization
+matplotlib>=3.11.2
+seaborn>=0.13.2
+
+# SQL analysis
+duckdb>=2.0.0
+
+# Excel export
+openpyxl>=3.1.5
+
+# Notebook runtime
+jupyter>=1.0.0
+ipykernel>=7.4.0

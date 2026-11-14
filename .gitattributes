@@ -1,0 +1,11 @@
+# Normalize line endings across platforms
+* text=auto eol=lf
+
+# Binary assets
+*.png binary
+*.xlsx binary
+*.xls binary
+
+# Data and notebooks should keep LF endings
+*.csv text eol=lf
+*.ipynb text eol=lf
