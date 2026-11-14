@@ -252,7 +252,7 @@ urbancart/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/<your-username>/urbancart.git
+git clone https://github.com/<nikhilkumar210h-debug>/urbancart.git
 cd urbancart
 ```
 
