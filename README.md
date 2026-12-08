@@ -252,7 +252,7 @@ urbancart/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/<nikhilkumar210h-debug>/urbancart.git
+git clone https://github.com/nikhil-kumar-210h/data-analysis-urbancart_order_data.git
 cd urbancart
 ```
 
