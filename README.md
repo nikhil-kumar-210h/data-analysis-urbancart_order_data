@@ -253,7 +253,7 @@ urbancart/
 
 ```bash
 git clone https://github.com/nikhil-kumar-210h/data-analysis-urbancart_order_data.git
-cd urbancart
+cd data-analysis-urbancart_order_data
 ```
 
 ### 2. Create and activate a virtual environment
